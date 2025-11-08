@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div class="acceso-container">
+        <h1>Bienvenido</h1>
+        <p>Este sitio contiene contenido para mayores de 18 años. Confirma tu edad para continuar.</p>
+        <button id="confirmarAcceso">Soy mayor de 18 años</button>
+        <button onclick="window.location.href=''">Salir</button>
+    </div>
+    
+    <script>
+        document.getElementById("confirmarAcceso").addEventListener("click", function() {
+            localStorage.setItem("mayorDeEdad", "true");
+            window.location.href = "inicio.html";
+        });
+    </script>
+</body>
+</html>

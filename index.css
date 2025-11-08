@@ -1,0 +1,45 @@
+/* Estilos generales */
+body {
+    font-family: 'Georgia', serif;
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor de acceso */
+.acceso-container {
+    text-align: center;
+    padding: 25px;
+    background-color: #2a2a2a;
+    border: 2px solid #b22222; /* Rojo profundo */
+    border-radius: 8px;
+    max-width: 400px;
+}
+
+h1, p {
+    color: #ffccd5; /* Rosa suave */
+}
+
+button {
+    margin: 15px;
+    padding: 12px 24px;
+    font-size: 1em;
+    background-color: #b22222;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #e31b2d; /* Rojo más brillante */
+}
+
+button:active {
+    background-color: #7f0000; /* Rojo oscuro */
+}
